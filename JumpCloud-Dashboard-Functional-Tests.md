@@ -25,7 +25,7 @@ On the test machine you wish to run the tests on clone the JumpCloud-Dashboard r
 
 Load the module using the `Import-Module` command pointed to the `JumpCloud.Dashboard.psd1` file.
 
-```
+```Pwsh
 $DashboardModule = '~/Git/jumpcloud-dashboard/JumpCloud.Dashboard/JumpCloud.Dashboard.psd1'
 Import-Module $DashboardModule
 ```
