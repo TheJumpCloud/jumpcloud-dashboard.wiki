@@ -30,8 +30,24 @@ $DashboardModule = '~/Git/jumpcloud-dashboard/JumpCloud.Dashboard/JumpCloud.Dash
 Import-Module $DashboardModule
 ```
 
-## Start-JCDashboard
+### Start-JCDashboard Tests
 
-### Default's
+For all tests use the `-NoUpdate` param. This parameter prevents the module from attempting to update to the latest version.
 
-## JumpCloud  
+### Default 
+
+```PowerShell
+Start-JCDashboard -NoUpdate
+```
+
+### LastContactDays param
+
+```PowerShell
+Start-JCDashboard -NoUpdate -LastContactDays
+```
+
+### RefreshInterval param  
+
+```PowerShell
+Start-JCDashboard -NoUpdate -RefreshInterval
+```
