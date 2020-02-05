@@ -2,7 +2,7 @@
 
 ![home_image](./images/dashboard.png)
 
-The JumpCloud Dashboard is designed to give JumpCloud Admins at-a-glance insights into their JumpCloud Organizations by providing actionable data in graphs and charts. JumpCloud Admins are also able to download reports from the graphs and charts generated from their JumpCloud Organization's data.
+The JumpCloud Dashboard is designed to give JumpCloud Admins at-a-glance insights into their JumpCloud Organizations by providing actionable data in the form of graphs and charts. JumpCloud Admins are also able to download reports from the graphs and charts generated from their JumpCloud Organization's data.
 
 ### Getting Started with the JumpCloud.Dashboard PowerShell Module
 
