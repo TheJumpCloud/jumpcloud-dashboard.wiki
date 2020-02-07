@@ -1,11 +1,11 @@
-## Running the JumpCloud Dashboard Module
+# Using the JumpCloud Dashboard Module
 
-- [Running the JumpCloud Dashboard Module](#running-the-jumpcloud-dashboard-module)
+- [Using the JumpCloud Dashboard Module](#using-the-jumpcloud-dashboard-module)
   - [Launching the JumpCloud Dashboard](#launching-the-jumpcloud-dashboard)
   - [Advanced Usages](#advanced-usages)
-- [Troubleshooting Tips](#troubleshooting-tips)
+  - [Troubleshooting Tips](#troubleshooting-tips)
 
-### Launching the JumpCloud Dashboard
+## Launching the JumpCloud Dashboard
 
 After the JumpCloud module is installed run the command:
 
@@ -32,7 +32,7 @@ If there is an update available for the module you will be asked if you would li
 
 The dashboard will load inside your default web browser.
 
-### Advanced Usages
+## Advanced Usages
 
 The Start-JCDashboard has additional parameters that can be used to specify how often the dashboard **refreshes** and which systems information to load based on the systems **last contact date**. 
 
