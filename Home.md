@@ -50,8 +50,8 @@ The JumpCloud.Dashboard PowerShell module is dependant on and requires the below
 
 #### Installation
 
-For more information on the install process, check out the [Installing the JumpCloud.Dashboard PowerShell Module](https://github.com/TheJumpCloud/jumpcloud-dashboard/wiki/Installing-The-JumpCloud-Dashboard-Module) wiki article.
+For more information on the install process, check out the [Installing the JumpCloud Dashboard Module](https://github.com/TheJumpCloud/jumpcloud-dashboard/wiki/Installing-The-JumpCloud-Dashboard-Module) wiki article.
 
 #### Running the JumpCloud Dashboard
 
-For more information on running the JumpCloud Dashboard, check out the [Start-JCDashboard](https://github.com/TheJumpCloud/jumpcloud-dashboard/wiki/Start-JCDashboard) wiki documentation.
+For more information on running the JumpCloud Dashboard, check out the [Running the JumpCloud Dashboard Module](https://github.com/TheJumpCloud/jumpcloud-dashboard/wiki/Running-The-JumpCloud-Dashboard-Module) wiki article and the [Start-JCDashboard](https://github.com/TheJumpCloud/jumpcloud-dashboard/wiki/Start-JCDashboard) documentation.
