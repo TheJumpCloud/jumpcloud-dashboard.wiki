@@ -1,7 +1,8 @@
 ## Installing the JumpCloud.Dashboard PowerShell Module
 
-- [Supported Platforms](#supported-platforms)
-- [Installing the JumpCloud Dashboard](#installing-the-jumpcloud-dashboard)
+- [Installing the JumpCloud.Dashboard PowerShell Module](#installing-the-jumpclouddashboard-powershell-module)
+  - [Supported Platforms](#supported-platforms)
+  - [Installing the JumpCloud Dashboard](#installing-the-jumpcloud-dashboard)
 
 ### Supported Platforms
 
@@ -27,5 +28,3 @@ Install-Module  "UniversalDashboard.Community", "UniversalDashboard.UDunDraw", "
 ```
 
 - On a Mac or Linux machine and need to install PowerShell? See [Installing PowerShell on Mac and Linux](https://github.com/TheJumpCloud/support/wiki/Installing-PowerShell-on-Mac-and-Linux)
-
-

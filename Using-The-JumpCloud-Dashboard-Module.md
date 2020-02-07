@@ -1,6 +1,7 @@
 ## Running the JumpCloud Dashboard Module
 
-- [Launching the JumpCloud.Dashboard](#launching-the-jumpclouddashboard)
+- [Running the JumpCloud Dashboard Module](#running-the-jumpcloud-dashboard-module)
+  - [Launching the JumpCloud Dashboard](#launching-the-jumpcloud-dashboard)
   - [Advanced Usages](#advanced-usages)
 - [Troubleshooting Tips](#troubleshooting-tips)
 
