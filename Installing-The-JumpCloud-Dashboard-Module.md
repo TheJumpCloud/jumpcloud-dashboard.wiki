@@ -4,7 +4,7 @@
     - [Step 1 - Verify PowerShell Version](#step-1---verify-powershell-version)
       - [Mac and Linux](#mac-and-linux)
       - [Windows](#windows)
-    - [Step 2 - Installing the JumpCloud.Dashboard Module](#step-2---installing-the-jumpclouddashboard-module)
+    - [Step 2 - Install the JumpCloud.Dashboard Module](#step-2---install-the-jumpclouddashboard-module)
 
 
 #### Step 1 - Verify PowerShell Version
@@ -53,7 +53,7 @@ On Windows? Ensure you are running Windows PowerShell version **5.0 or greater**
 
 The command `$PSVersionTable` can be used to check the version of PowerShell installed.
 
-#### Step 2 - Installing the JumpCloud.Dashboard Module
+#### Step 2 - Install the JumpCloud.Dashboard Module
 
 Installing the JumpCloud.Dashboard module can be done by running a single PowerShell command to install the module and its dependencies.
 
