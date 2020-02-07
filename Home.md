@@ -6,7 +6,7 @@ The [JumpCloud.Dashboard PowerShell Module](https://www.powershellgallery.com/pa
 
 This module runs on Mac, Windows, or Linux machines and is supported on both Windows PowerShell and PowerShell Core.
 
-The dashboards within this module provide at-a-glance insights into key information and one-click access to export information to CSV.
+The dashboards within this module provide at-a-glance insights into key JumpCloud directory information and one-click access to export this information to CSV.
 
 ## Installing the JumpCloud.Dashboard PowerShell Module
 
