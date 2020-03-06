@@ -1,18 +1,33 @@
 # Using the JumpCloud Dashboard Module
 
 - [Using the JumpCloud Dashboard Module](#using-the-jumpcloud-dashboard-module)
-  - [Launching the JumpCloud Dashboard](#launching-the-jumpcloud-dashboard)
-  - [Advanced Usages](#advanced-usages)
+  - [Basic Usage](#basic-usage)
+    - [Launching the JumpCloud Dashboard](#launching-the-jumpcloud-dashboard)
+    - [Displaying Systems That Have Been Online Within The Last X Days](#displaying-systems-that-have-been-online-within-the-last-x-days)
+    - [Configuring the Refresh Interval of the Dashboard Components](#configuring-the-refresh-interval-of-the-dashboard-components)
+  - [Layout Options](#layout-options)
+    - [Viewing Dashboard Components One At A Time](#viewing-dashboard-components-one-at-a-time)
+    - [Setting The Component Cycle Interval](#setting-the-component-cycle-interval)
+    - [Viewing Specific Dashboard Components One At A Time](#viewing-specific-dashboard-components-one-at-a-time)
+    - [User Dashboard Components](#user-dashboard-components)
+    - [System Dashboard Components](#system-dashboard-components)
+      - [Using IncludeComponent](#using-includecomponent)
+      - [Using ExcludeComponent](#using-excludecomponent)
   - [Troubleshooting Tips](#troubleshooting-tips)
 
-## Launching the JumpCloud Dashboard
+## Basic Usage
+
+Need to install the module? See [Installing the JumpCloud.Dashboard PowerShell Module](https://github.com/TheJumpCloud/jumpcloud-dashboard/wiki/Installing-The-JumpCloud-Dashboard-Module)
+
+### Launching the JumpCloud Dashboard
 
 After the JumpCloud module is installed run the command:
 
 ```Pwsh
 Start-JCDashboard
 ```
-Authenticate the module to the JumpCloud API using a JumpCloud API key.
+
+Authenticate the module to JumpCloud using a JumpCloud API key.
 
 Locate your JumpCloud API key within the JumpCloud admin console. Need help finding your JumpCloud API key? [Follow this link](https://support.jumpcloud.com/support/s/article/jumpcloud-apis1).
 
@@ -32,12 +47,9 @@ If there is an update available for the module you will be asked if you would li
 
 The dashboard will load inside your default web browser.
 
-## Advanced Usages
+### Displaying Systems That Have Been Online Within The Last X Days
 
-The Start-JCDashboard has additional parameters that can be used to specify how often the dashboard **refreshes** and which systems information to load based on the systems **last contact date**. 
-
-Find examples for using these parameters below.
-
+The [-LastContactDays](https://github.com/TheJumpCloud/jumpcloud-dashboard/wiki/Start-JCDashboard#-lastcontactdays) parameter of the `Start-JCDashboard` function can be used to specify which systems to load into dashboard components based on the systems **last contact date**.
 
 ```powershell
 Start-JCDashboard -LastContactDays 10
@@ -46,9 +58,103 @@ Start-JCDashboard -LastContactDays 10
 Launches the JumpCloud Dashboard and only displays systems that have contacted JumpCloud in the last 10 days.
 
 ```powershell
-Start-JCDashboard -RefreshInterval 90
+Start-JCDashboard -LastContactDays 30
 ```
-Launches the JumpCloud Dashboard and sets the component refresh interval to 90 seconds.
+
+Launches the JumpCloud Dashboard and only displays systems that have contacted JumpCloud in the last 30 days.
+
+### Configuring the Refresh Interval of the Dashboard Components
+
+The [-RefreshInterval](https://github.com/TheJumpCloud/jumpcloud-dashboard/wiki/Start-JCDashboard#-refreshinterval) parameter of the `Start-JCDashboard` function can be used to specify how often dashboard components refresh. This parameter value is defined in seconds. If your organization has a high number of users and systems increasing this value can improve overall performace of the dashboard.
+
+The default value for the refresh interval is 60 seconds.
+
+```powershell
+Start-JCDashboard -RefreshInterval 30
+```
+
+Launches the JumpCloud Dashboard and sets the component refresh interval to 30 seconds.
+
+```powershell
+Start-JCDashboard -RefreshInterval 300
+```
+
+Launches the JumpCloud Dashboard and sets the component refresh interval to 5 minutes (300 seconds).
+
+## Layout Options
+
+The components of the JumpCloud Dashboard can be viewed together on a single dashboard page (default view) or one at a time on standalone pages (singleComponent view) the [-Layout](https://github.com/TheJumpCloud/jumpcloud-dashboard/wiki/Start-JCDashboard#-layout) parameter of `Start-JCDashboard` can be used to toggle between layout options.
+
+### Viewing Dashboard Components One At A Time
+
+```PowerShell
+Start-JCDashboard -Layout singleComponent
+```
+
+When calling Start-JCDashboard with the **singleComponent** layout the dashboard will load only one dashboard component at a time and cycle through the specified dashboard components. Find below a list of all dashboard components. If the `-includeComponent` or `-excludeComponent` parameters are not specified all components will be cycled.
+
+### Setting The Component Cycle Interval
+
+The default cycle interval when viewing more then one component with the **singleComponent** layout is 60 seconds. The cycle interval can be specified using the [-CycleInterval](https://github.com/TheJumpCloud/jumpcloud-dashboard/wiki/Start-JCDashboard#-cycleinterval) parameter.
+
+```PowerShell
+Start-JCDashboard -Layout singleComponent -CycleInterval 15
+```
+
+Launches all components of the JumpCloud dashboard one at a time with a 15 second page cycle interval.
+
+```PowerShell
+Start-JCDashboard -Layout singleComponent -CycleInterval 300
+```
+
+Launches all components of the JumpCloud dashboard one at a time with a 300 second page cycle interval.
+
+### Viewing Specific Dashboard Components One At A Time
+
+ The parameters `-IncludeComponent` or `-ExcludeComponent` can be used to view specific dashboard components when calling `-Layout singleComponent`.
+
+ ### User Dashboard Components
+
+| Component Name           | Component Type | Description                                                         |
+|--------------------------|----------------|---------------------------------------------------------------------|
+| user_mfaStatus           | Doughnut chart | Displays user MFA configuration state                               |
+| user_newUsers            | List           | Displays users created in last 7 days                               |
+| user_passwordChanges     | List           | Displays recent password changes                                    |
+| user_passwordExpirations | List           | Displays users with upcoming password expirations                   |
+| user_privilegedUsers     | List           | Displays users configured with privileged JumpCloud access          |
+| user_userStates          | List           | Displays users in actioable states (locked out, expired, suspended) |
+
+### System Dashboard Components
+
+| Component Name      | Component Type  | Description                               |
+|---------------------|-----------------|-------------------------------------------|
+| system_agentVersion | Bar chart       | Displays systems agent version            |
+| system_lastContact  | Bar chart       | Displays systems last contact date        |
+| system_mfaStatus    | Doughnut chart  | Displays system MFA configuration state   |
+| system_newSystems   | List            | Displays systems created in last 7 days   |
+| system_os           | Doughnut  chart | Displays systems operating system         |
+| system_version      | Bar chart       | Displays systems operating system version |
+
+#### Using IncludeComponent
+
+The [-IncludeComponent](https://github.com/TheJumpCloud/jumpcloud-dashboard/wiki/Start-JCDashboard#-excludecomponent) parameter can be used when calling `-Layout singleComponent` to view specific dashboard components.
+
+```PowerShell
+Start-JCDashboard -Layout singleComponent -IncludeComponent user_mfaStatus, system_mfaStatus
+```
+
+Launches the JumpCloud dashboard in single component layout mode and only cycles between the user_mfaStatus and system_mfaStatus components
+
+#### Using ExcludeComponent
+
+The [-ExcludeComponent](https://github.com/TheJumpCloud/jumpcloud-dashboard/wiki/Start-JCDashboard#-includecomponent) parameter can be used when calling `-Layout singleComponent` to exclude viewing specific dashboard.
+
+```PowerShell
+Start-JCDashboard -Layout singleComponent -ExcludeComponent system_os, system_version, user_mfaStatus
+```
+
+Launches the JumpCloud dashboard in single component layout mode and launches all components except the system_os, system_version, and user_mfaStatus components
+
 
 ## Troubleshooting Tips
 
