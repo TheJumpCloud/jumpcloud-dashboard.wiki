@@ -65,7 +65,7 @@ Launches the JumpCloud Dashboard and only displays systems that have contacted J
 
 ### Configuring the Refresh Interval of the Dashboard Components
 
-The [-RefreshInterval](https://github.com/TheJumpCloud/jumpcloud-dashboard/wiki/Start-JCDashboard#-refreshinterval) parameter of the `Start-JCDashboard` function can be used to specify how often dashboard components refresh. This parameter value is defined in seconds. If your organization has a high number of users and systems increasing this value can improve overall performace of the dashboard.
+The [-RefreshInterval](https://github.com/TheJumpCloud/jumpcloud-dashboard/wiki/Start-JCDashboard#-refreshinterval) parameter of the `Start-JCDashboard` function can be used to specify how often dashboard components refresh. This parameter value is defined in seconds. If your organization has a high number of users and systems increasing this value can improve overall performance of the dashboard.
 
 The default value for the refresh interval is 60 seconds.
 
@@ -122,7 +122,7 @@ Launches all components of the JumpCloud dashboard one at a time with a 300 seco
 | user_passwordChanges     | List           | Displays recent password changes                                    |
 | user_passwordExpirations | List           | Displays users with upcoming password expirations                   |
 | user_privilegedUsers     | List           | Displays users configured with privileged JumpCloud access          |
-| user_userStates          | List           | Displays users in actioable states (locked out, expired, suspended) |
+| user_userStates          | List           | Displays users in actionable states (locked out, expired, suspended) |
 
 ### System Dashboard Components
 
