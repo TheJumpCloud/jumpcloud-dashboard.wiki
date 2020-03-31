@@ -135,6 +135,17 @@ Launches all components of the JumpCloud dashboard one at a time with a 300 seco
 | system_os           | Doughnut  chart | Displays systems operating system         |
 | system_version      | Bar chart       | Displays systems operating system version |
 
+### Associations Dashboard Components
+
+| Component Name      | Component Type  | Description                               |
+|---------------------|-----------------|-------------------------------------------|
+| associations_o365 | Doughnut chart       | Displays Office 365 bound users            |
+| associations_gsuite  | Doughnut chart       | Displays Google Suite bound users        |
+| associations_ldap    | Doughnut chart  | Displays LDAP bound users   |
+| associations_radius   | List            | Displays Radius servers and Group associations   |
+| associations_useractivationstatus           | Doughnut  chart | Displays active and inactive users         |
+| associations_syspolicy      | List       | Displays system policy user and group associations |
+
 #### Using IncludeComponent
 
 The [-IncludeComponent](https://github.com/TheJumpCloud/jumpcloud-dashboard/wiki/Start-JCDashboard#-excludecomponent) parameter can be used when calling `-Layout singleComponent` to view specific dashboard components.
