@@ -11,6 +11,7 @@
     - [Viewing Specific Dashboard Components One At A Time](#viewing-specific-dashboard-components-one-at-a-time)
     - [User Dashboard Components](#user-dashboard-components)
     - [System Dashboard Components](#system-dashboard-components)
+    - [Associations Dashboard Components](#associations-dashboard-components)
       - [Using IncludeComponent](#using-includecomponent)
       - [Using ExcludeComponent](#using-excludecomponent)
   - [Troubleshooting Tips](#troubleshooting-tips)
@@ -115,13 +116,13 @@ Launches all components of the JumpCloud dashboard one at a time with a 300 seco
 
  ### User Dashboard Components
 
-| Component Name           | Component Type | Description                                                         |
-|--------------------------|----------------|---------------------------------------------------------------------|
-| user_mfaStatus           | Doughnut chart | Displays user MFA configuration state                               |
-| user_newUsers            | List           | Displays users created in last 7 days                               |
-| user_passwordChanges     | List           | Displays recent password changes                                    |
-| user_passwordExpirations | List           | Displays users with upcoming password expirations                   |
-| user_privilegedUsers     | List           | Displays users configured with privileged JumpCloud access          |
+| Component Name           | Component Type | Description                                                          |
+|--------------------------|----------------|----------------------------------------------------------------------|
+| user_mfaStatus           | Doughnut chart | Displays user MFA configuration state                                |
+| user_newUsers            | List           | Displays users created in last 7 days                                |
+| user_passwordChanges     | List           | Displays recent password changes                                     |
+| user_passwordExpirations | List           | Displays users with upcoming password expirations                    |
+| user_privilegedUsers     | List           | Displays users configured with privileged JumpCloud access           |
 | user_userStates          | List           | Displays users in actionable states (locked out, expired, suspended) |
 
 ### System Dashboard Components
@@ -137,14 +138,14 @@ Launches all components of the JumpCloud dashboard one at a time with a 300 seco
 
 ### Associations Dashboard Components
 
-| Component Name      | Component Type  | Description                               |
-|---------------------|-----------------|-------------------------------------------|
-| associations_o365 | Doughnut chart       | Displays Office 365 bound users            |
-| associations_gsuite  | Doughnut chart       | Displays Google Suite bound users        |
-| associations_ldap    | Doughnut chart  | Displays LDAP bound users   |
-| associations_radius   | List            | Displays Radius servers and Group associations   |
-| associations_useractivationstatus           | Doughnut  chart | Displays active and inactive users         |
-| associations_syspolicy      | List       | Displays system policy user and group associations |
+| Component Name                    | Component Type  | Description                                        |
+|-----------------------------------|-----------------|----------------------------------------------------|
+| associations_o365                 | Doughnut chart  | Displays Office 365 bound users                    |
+| associations_gsuite               | Doughnut chart  | Displays Google Suite bound users                  |
+| associations_ldap                 | Doughnut chart  | Displays LDAP bound users                          |
+| associations_radius               | List            | Displays Radius servers and Group associations     |
+| associations_useractivationstatus | Doughnut  chart | Displays active and inactive users                 |
+| associations_syspolicy            | List            | Displays system policy user and group associations |
 
 #### Using IncludeComponent
 
@@ -165,7 +166,6 @@ Start-JCDashboard -Layout singleComponent -ExcludeComponent system_os, system_ve
 ```
 
 Launches the JumpCloud dashboard in single component layout mode and launches all components except the system_os, system_version, and user_mfaStatus components
-
 
 ## Troubleshooting Tips
 
