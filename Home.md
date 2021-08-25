@@ -1,6 +1,6 @@
 # The JumpCloud.Dashboard PowerShell Module
 
-Module Deprecated
+## Module Deprecated
 This Module is deprecated and has been replaced by the [JumpCloud Homepage](https://support.jumpcloud.com/support/s/article/JumpCloud-Homepage)
 
 ![home_image](./images/dashboard.png)
