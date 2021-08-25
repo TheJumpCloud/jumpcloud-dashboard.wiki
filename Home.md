@@ -1,5 +1,8 @@
 # The JumpCloud.Dashboard PowerShell Module
 
+Module Deprecated
+This Module is deprecated and has been replaced by the [JumpCloud Homepage](https://support.jumpcloud.com/support/s/article/JumpCloud-Homepage)
+
 ![home_image](./images/dashboard.png)
 
 The [JumpCloud.Dashboard PowerShell Module](https://www.powershellgallery.com/packages/JumpCloud.Dashboard) is module that can be used to launch dashboards containing rich JumpCloud directory information.
